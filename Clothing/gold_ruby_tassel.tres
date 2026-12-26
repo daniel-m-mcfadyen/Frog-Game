@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ClothingIteam" format=3 uid="uid://ciykykqns55p8"]
+
+[ext_resource type="Script" uid="uid://bktxn16ksjc5o" path="res://Clothing/clothing_item.gd" id="1_wh15q"]
+
+[resource]
+script = ExtResource("1_wh15q")
+item_name = "Gold Ruby Tassel"
+metadata/_custom_type_script = "uid://bktxn16ksjc5o"
