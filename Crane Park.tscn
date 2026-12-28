@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cggqrgoewtimo"]
+
+[ext_resource type="Script" uid="uid://bgb0sqptcg0t0" path="res://textbox.gd" id="1_w78uc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mdfkw"]
+bg_color = Color(0, 0, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 1, 1, 1)
+
+[node name="Textbox" type="CanvasLayer" unique_id=1490439467]
+script = ExtResource("1_w78uc")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1339490954]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -324.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="Panel" type="Panel" parent="MarginContainer" unique_id=841360570]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_mdfkw")
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer" unique_id=42087490]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer" unique_id=2088827834]
+layout_mode = 2
+
+[node name="Start" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=48946264]
+custom_minimum_size = Vector2(33, 0)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 60
+text = "*"
+
+[node name="Label" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=1857651654]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 60
+text = "Text"
+autowrap_mode = 3
+clip_text = true
+
+[node name="End" type="Label" parent="MarginContainer/MarginContainer/HBoxContainer" unique_id=1651733972]
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+theme_override_font_sizes/font_size = 60
+text = "v"

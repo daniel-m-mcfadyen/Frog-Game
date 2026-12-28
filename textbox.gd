@@ -2,10 +2,10 @@ extends CanvasLayer
 
 const CHAR_READ_RATE = 0.05
 
-@onready var textbox_container = $TextboxContainer
-@onready var start_symbol = $TextboxContainer/MarginContainer/HBoxContainer/Start
-@onready var end_symbol = $TextboxContainer/MarginContainer/HBoxContainer/End
-@onready var label = $TextboxContainer/MarginContainer/HBoxContainer/Label
+@onready var textbox_container = $MarginContainer
+@onready var start_symbol = $MarginContainer/MarginContainer/HBoxContainer/Start
+@onready var end_symbol = $MarginContainer/MarginContainer/HBoxContainer/End
+@onready var label = $MarginContainer/MarginContainer/HBoxContainer/Label
 
 enum State {
 	READY,

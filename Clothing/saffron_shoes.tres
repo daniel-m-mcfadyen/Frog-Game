@@ -6,6 +6,7 @@
 script = ExtResource("1_j42jw")
 item_name = "Saffron Shoes"
 type = 2
+multiplier = 3.0
 primary_colour = 0
 secondary_colour = 2
 metadata/_custom_type_script = "uid://bktxn16ksjc5o"
