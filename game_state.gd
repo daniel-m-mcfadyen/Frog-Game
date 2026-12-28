@@ -2,6 +2,8 @@ extends Node
 
 signal outfit_changed
 
+enum Colours { RED, BLACK, PURPLE, YELLOW, ORANGE, WHITE }
+
 var current_edict = {
 	"like" : null,
 	"dislike" : null
@@ -34,3 +36,17 @@ func start_new_round():
 func equip_item(item):
 	worn[item.type] = item
 	outfit_changed.emit()
+
+func new_edict():
+	var edicts = Colours.values()
+	edicts.shuffle()
+	print(edicts[0])
+	print(edicts[1])
+	add_edict(edicts[0], edicts[1])
+	
+	
+func _ready():
+	start_new_round()
+
+func get_edict():
+	return current_edict

@@ -10,3 +10,4 @@ enum Colours { RED, BLACK, PURPLE, YELLOW, ORANGE, WHITE }
 @export var multiplier: float = 1.0
 @export var primary_colour: Colours = Colours.YELLOW
 @export var secondary_colour: Colours = Colours.RED
+@export var image: Texture2D

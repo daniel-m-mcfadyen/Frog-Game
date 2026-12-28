@@ -1,6 +1,7 @@
 [gd_resource type="Resource" script_class="ClothingItem" format=3 uid="uid://cca685umv6ed0"]
 
 [ext_resource type="Script" uid="uid://bktxn16ksjc5o" path="res://Clothing/clothing_item.gd" id="1_mvyjo"]
+[ext_resource type="Texture2D" uid="uid://cyk24xwutjrt6" path="res://Clothing/Gold thread scarlett dress.png" id="1_y1nps"]
 
 [resource]
 script = ExtResource("1_mvyjo")
@@ -9,4 +10,5 @@ type = 1
 points = 100
 primary_colour = 0
 secondary_colour = 3
+image = ExtResource("1_y1nps")
 metadata/_custom_type_script = "uid://bktxn16ksjc5o"
