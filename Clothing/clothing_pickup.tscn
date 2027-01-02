@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cgj0g2srtbjfg"]
+
+[ext_resource type="Script" uid="uid://8esplltbojs5" path="res://Clothing/clothing_pickup.gd" id="1_xjk1j"]
+
+[node name="ClothingPickup" type="TextureButton" unique_id=1131685445]
+custom_minimum_size = Vector2(128, 128)
+offset_left = 24.0
+offset_top = 26.0
+offset_right = 32.0
+offset_bottom = 34.0
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("1_xjk1j")
+
+[connection signal="pressed" from="." to="." method="when_pressed"]

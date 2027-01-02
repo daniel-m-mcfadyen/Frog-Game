@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://b1jb456uja0ng"]
+
+[ext_resource type="Script" uid="uid://bexeemtuxeses" path="res://ui/action_menu.gd" id="1_tpary"]
+
+[node name="ActionMenu" type="PanelContainer" unique_id=520617797]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_tpary")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=177081275]
+layout_mode = 2
+
+[node name="MainPage" type="VBoxContainer" parent="VBoxContainer" unique_id=1912133461]
+layout_mode = 2
+
+[node name="MoveButton" type="Button" parent="VBoxContainer/MainPage" unique_id=354463273]
+layout_mode = 2
+
+[node name="ItemsButton" type="Button" parent="VBoxContainer/MainPage" unique_id=1847170867]
+layout_mode = 2
+
+[node name="MovePage" type="VBoxContainer" parent="VBoxContainer" unique_id=1774525813]
+layout_mode = 2
+
+[node name="ItemsPage" type="VBoxContainer" parent="VBoxContainer" unique_id=88729935]
+layout_mode = 2
+
+[node name="ItemsLabel" type="Label" parent="VBoxContainer/ItemsPage" unique_id=1200070786]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1108691601]
+layout_mode = 2

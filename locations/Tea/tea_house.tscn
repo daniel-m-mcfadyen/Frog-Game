@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bh1nibagfpe6s"]
+
+[ext_resource type="PackedScene" uid="uid://cgj0g2srtbjfg" path="res://Clothing/clothing_pickup.tscn" id="1_xsltb"]
+[ext_resource type="Resource" uid="uid://cca685umv6ed0" path="res://Clothing/items/gold_thread_saffron_dress.tres" id="2_5i0ql"]
+[ext_resource type="Resource" uid="uid://ciykykqns55p8" path="res://Clothing/items/gold_ruby_tassel.tres" id="3_gj75g"]
+[ext_resource type="Resource" uid="uid://3p1o3bqnroul" path="res://Clothing/items/saffron_shoes.tres" id="4_mvtmu"]
+
+[node name="TeaHouse" type="Control" unique_id=381955007]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ClothingPickup" parent="." unique_id=1508140946 instance=ExtResource("1_xsltb")]
+layout_mode = 0
+offset_left = 59.0
+offset_top = 96.0
+offset_right = 233.0
+offset_bottom = 224.0
+item = ExtResource("2_5i0ql")
+
+[node name="ClothingPickup2" parent="." unique_id=1446477861 instance=ExtResource("1_xsltb")]
+layout_mode = 0
+offset_left = 645.0
+offset_top = 186.0
+offset_right = 865.0
+offset_bottom = 314.0
+item = ExtResource("3_gj75g")
+
+[node name="ClothingPickup3" parent="." unique_id=1753080276 instance=ExtResource("1_xsltb")]
+layout_mode = 0
+offset_left = 528.0
+offset_top = 447.0
+offset_right = 711.0
+offset_bottom = 575.0
+item = ExtResource("4_mvtmu")
